@@ -1,11 +1,16 @@
-# Mehmet (Memo) – Bregenz
+## Aktueller Entwicklungsstand
 
-Ich suche eine Lehrstelle in der IT.
+- OpenClaw lokal eingerichtet
+- Ollama erfolgreich verbunden
+- Lokale KI-Modelle getestet (Gemma 3 12B und Qwen 2.5 14B)
+- KI-Agent erfolgreich gestartet
+- Tool-Aufrufe getestet
+- Dateien im Workspace erstellt
+- CSV-Dateien mit strukturierten Daten erstellt
+- Workspace-Berechtigungen untersucht
 
-## Projekte
-- [KI-Anfragen-Assistent (Demo)](https://github.com/Explorer0606/ki-anfragen-assistent): Eine lokale KI schreibt Antwortentwürfe und schickt sie per Telegram zur Freigabe (n8n, Ollama).
-- Python-Skript: Antworten auf Anfragen mit Ollama
-- KI-Videos lokal erzeugt mit LTX Desktop
-
-## Sprachen
-Türkisch (Muttersprache), Deutsch, Englisch (fließend)
+### Nächste Schritte
+- Kontrollierten Dateizugriff einrichten
+- Telegram integrieren
+- Kundenservice-Agent entwickeln
+- Automatisierte Kundenanfragen bearbeiten
