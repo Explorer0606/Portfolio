@@ -1,16 +1,14 @@
-## Aktueller Entwicklungsstand
+# KI-Anfragen-Assistent
 
-- OpenClaw lokal eingerichtet
-- Ollama erfolgreich verbunden
-- Lokale KI-Modelle getestet (Gemma 3 12B und Qwen 2.5 14B)
-- KI-Agent erfolgreich gestartet
-- Tool-Aufrufe getestet
-- Dateien im Workspace erstellt
-- CSV-Dateien mit strukturierten Daten erstellt
-- Workspace-Berechtigungen untersucht
+Lernprojekt: Eine Kundenanfrage kommt rein, eine lokale KI schreibt einen Antwortentwurf und schickt ihn per Telegram zur Freigabe.
 
-### Nächste Schritte
-- Kontrollierten Dateizugriff einrichten
-- Telegram integrieren
-- Kundenservice-Agent entwickeln
-- Automatisierte Kundenanfragen bearbeiten
+## Technik
+- n8n (in Docker)
+- Ollama mit gemma3:12b
+- Telegram-Bot
+
+## Ablauf
+Anfrage → n8n → Ollama → Telegram
+
+## Screenshot
+![Telegram](screenshot.png)
